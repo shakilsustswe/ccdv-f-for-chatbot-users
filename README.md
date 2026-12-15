@@ -34,3 +34,7 @@ Add it to a `src/i18n/ja_*.json` file and build again.
 ## Kept out of git
 
 See `.gitignore`: API keys and `.env` files, the Pearson VUE screenshot, and third-party study material.
+
+## License
+
+[CC BY 4.0](LICENSE) - you may share and adapt this material, including commercially, as long as you credit the author (shakilsustswe) and link to the license.
