@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CCDV-F One-Page Checklist (Exam: Dec 17, 2026)</title>
+<style>
+@page{size:A4;margin:10mm}
+body{font:12px/1.4 system-ui,"Segoe UI",sans-serif;color:#1f1e1b;max-width:190mm;margin:0 auto;padding:8px}
+h1{font-size:17px;margin:0}h2{font-size:13px;margin:10px 0 4px;border-bottom:1px solid #ccc;padding-bottom:2px}
+.sub{color:#666;margin:2px 0 6px}
+label{display:block;margin:1px 0}input{margin-right:6px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:3px 6px;text-align:left;font-size:11.5px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.note{font-size:11px;color:#555;margin-top:6px}
+</style>
+</head>
+<body>
+<h1>CCDV-F Checklist &mdash; Exam Thu 17 Dec 2026</h1>
+<p class="sub">Exam guide v1.1 (from Dec 7): 70 items (60 scored, 10 unscored), 120 min, pass = scaled 720/1000. Plan: 42 h. Format and weights are from unofficial sources &mdash; confirm on Pearson / the official page.</p>
+
+<h2>1. Admin</h2>
+<div class="cols"><div>
+<label><input type="checkbox">Confirm on Pearson: time limit, pass mark, exam time</label>
+<label><input type="checkbox">ID name matches registration</label>
+<label><input type="checkbox">Check whether practice sets are pre- or post-Dec 7 blueprint</label>
+</div><div>
+<label><input type="checkbox">Run offline sims (retry, tool loop, agent limits)</label>
+<label><input type="checkbox">Run the MCP lab in Claude Code once</label>
+<label><input type="checkbox">Ask colleagues: hardest domains (no exam content!)</label>
+</div></div>
+
+<h2>2. Domains (v1.1 weights) &mdash; NEW = new or bigger in v1.1</h2>
+<table>
+<tr><th>Done</th><th>Domain</th><th>Weight</th><th>Hours</th><th>Must-know</th></tr>
+<tr><td><input type="checkbox"></td><td>Applications &amp; Integration</td><td>20% <small>(was 33)</small></td><td>8</td><td>Messages API, stateless, stop_reason, retry 429/5xx/529 only, streaming; NEW: app vs API boundary, config/secrets/CI (claude -p)</td></tr>
+<tr><td><input type="checkbox"></td><td>Agents &amp; Workflows</td><td>17%</td><td>7</td><td>Workflow vs agent, 5 patterns, max turns/budget; NEW: Agent SDK vs raw loop, SDK hooks, diagnosing loops</td></tr>
+<tr><td><input type="checkbox"></td><td>Prompt &amp; Context Eng.</td><td>15% <small>(was 11)</small></td><td>6</td><td>System prompt, few-shot, XML tags, compaction, structured output + validation; NEW: grounding &amp; citations (answer only from sources, quote first)</td></tr>
+<tr><td><input type="checkbox"></td><td>Model Selection &amp; Optim.</td><td>12% <small>(was 17)</small></td><td>5</td><td>Tier choice, caching (stable prefix first), Batch 50%, cost diagnosis; NEW: release planning (retirements, eval before migrating)</td></tr>
+<tr><td><input type="checkbox"></td><td>Eval, Testing, Debugging</td><td>10% <small>(was 3)</small></td><td>4&ndash;5</td><td>Test sets, code graders, LLM-judge rubric, regression runs, tracing; NEW: failure-mode diagnosis (symptom &rarr; cause &rarr; fix)</td></tr>
+<tr><td><input type="checkbox"></td><td>Tools &amp; MCP</td><td>10%</td><td>4</td><td>Tool loop + tool_use_id, descriptions, is_error, tool_choice, response shaping, MCP; NEW: which mechanism (tool/MCP/skill/subagent/hook/permission)</td></tr>
+<tr><td><input type="checkbox"></td><td>Claude Code</td><td>8% <small>(was 3)</small></td><td>3&ndash;4</td><td>CLAUDE.md levels, /init, rules files; NEW: skills, subagents, hooks, permissions, plugins (self-contained); enforce vs convey</td></tr>
+<tr><td><input type="checkbox"></td><td>Security &amp; Safety</td><td>8%</td><td>3&ndash;4</td><td>Prompt injection (data not commands), least privilege, approval gates, deterministic guardrails, keys server-side</td></tr>
+</table>
+
+<h2>3. Schedule (42 h)</h2>
+<div class="cols"><div>
+<label><input type="checkbox"><b>Fri 11</b> (9 h) Udemy + trainer M1, M3</label>
+<label><input type="checkbox"><b>Sat 12</b> (9 h) M5 grounding, M6 eval, M4 Claude Code + sims</label>
+<label><input type="checkbox"><b>Sun 13</b> Rest</label>
+</div><div>
+<label><input type="checkbox"><b>Mon 14</b> (9 h) M2, M7, M8; Udemy timed set</label>
+<label><input type="checkbox"><b>Tue 15</b> (9 h) Full timed practice (70 q / 120 min); review every miss</label>
+<label><input type="checkbox"><b>Wed 16</b> (6 h) Weak domains only; mock site; rest early</label>
+</div></div>
+
+<h2>4. Resources &mdash; one job each</h2>
+<label><input type="checkbox"><b>Study text (.md)</b>: read concepts once</label>
+<label><input type="checkbox"><b>Udemy</b> (15 h): course + timed practice exams &mdash; aim 90%+</label>
+<label><input type="checkbox"><b>My trainer</b> (v1.1 update): NEW v1.1 lessons, mechanism matcher, Final mock &nbsp;&nbsp; <b>LinkedIn PDF</b>: timed self-test &nbsp;&nbsp; <b>Colleague mock site</b>: interface dry run on Dec 16</label>
+
+<h2>5. Exam-day rules (Exam Policy)</h2>
+<div class="cols"><div>
+<label><input type="checkbox">Valid government ID, name matches registration</label>
+<label><input type="checkbox">One monitor, clear desk, no notes or extra devices</label>
+<label><input type="checkbox">No AI tools, no outside help, no unscheduled breaks</label>
+</div><div>
+<label><input type="checkbox">Don't copy, record or share any exam questions</label>
+<label><input type="checkbox">Read constraints first: cost / latency / security</label>
+<label><input type="checkbox">Prefer simple, enforceable, least-privilege answers</label>
+</div></div>
+<p class="note">Rules of thumb: retry only transient errors &bull; enforce with hooks/permissions, convey with CLAUDE.md &bull; start with the simplest workflow &bull; treat external content as data &bull; human approval for irreversible actions.</p>
+</body>
+</html>

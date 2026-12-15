@@ -1,0 +1,19 @@
+# Secrets - never commit keys
+.env
+.env.*
+*.key
+*secret*
+.claude/settings.local.json
+
+# Personal or third-party files kept out of git
+Screenshot_*.jpeg
+*pearsonvue*
+ByLinkdin.pdf
+*ENBYNote*
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
