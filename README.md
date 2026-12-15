@@ -1,5 +1,7 @@
 # CCDV-F study kit
 
+English | [日本語](README.ja.md)
+
 Original practice material for Claude Certified Developer – Foundations. Not real exam content.
 
 ## What is here
